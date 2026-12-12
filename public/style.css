@@ -2,3 +2,14 @@
 
 /* SEO V3 */
 .v3-budget{padding:clamp(16px,4vw,28px);border:1px solid #d4d9da;border-radius:12px;background:#f4f5f2;margin-bottom:32px}.v3-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:20px 0}.v3-field{display:grid;gap:6px;font-weight:600;color:#13262e}.v3-field input{width:100%;min-width:0;padding:12px;border:1px solid #87959b;border-radius:6px;background:#fff;color:#13262e;font:inherit}.v3-result{display:block;margin:16px 0;font-size:1.2rem;font-weight:700;overflow-wrap:anywhere;color:#13262e}.v3-budget .btn{margin-bottom:8px}.v3-budget p{font-size:1rem}@media(max-width:600px){.v3-fields{grid-template-columns:1fr}}
+
+/* DOGU SAHA FOTO 2026 */
+.real-saha-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:16px 0 24px}
+.real-saha-grid figure{margin:0;overflow:hidden;border:1px solid #d9dfe1;border-radius:8px;background:#fff;color:#182a32}
+.real-saha-grid a{display:block;background:#e9eef0}
+.real-saha-grid img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:contain;background:#e9eef0}
+.real-saha-grid figcaption{padding:12px 14px;font-size:.9rem;line-height:1.5}
+.real-saha-note{max-width:72ch;margin:12px 0 22px;line-height:1.65}
+.real-saha-block h3{margin:22px 0 8px}
+@media(max-width:760px){.real-saha-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.real-saha-grid{grid-template-columns:1fr}}
